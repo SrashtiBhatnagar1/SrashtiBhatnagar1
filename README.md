@@ -12,7 +12,6 @@
 - Strong in Java, Spring Boot, and REST APIs
 - Interested in backend architecture and distributed systems
 
-<img width="532" height="217" alt="image" src="https://github.com/user-attachments/assets/be8675da-3b63-48d8-87b9-5e9367c86c71" />
 
 
 ---
@@ -69,6 +68,11 @@ A lightweight productivity tool inspired by Notion that allows users to create, 
 - Clean and minimal UI
 
 **Tech:** TypeScript, Convex, React
+
+<img width="1537" height="800" alt="image" src="https://github.com/user-attachments/assets/7b9c7347-58a2-4d25-9a0f-00b7e2b344a9" />
+<img width="1537" height="800" alt="image" src="https://github.com/user-attachments/assets/93e10a85-0a24-41d4-9482-6c4df32a7442" />
+
+
 
 ---
 
