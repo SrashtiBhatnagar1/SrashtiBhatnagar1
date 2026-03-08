@@ -43,6 +43,10 @@ A real-time messaging application that allows users to communicate instantly wit
 
 **Tech:** TypeScript, Convex, React, Clerk
 
+<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/d8d7db13-e086-48d1-afa4-f498218af8ce" />
+<img width="1537" height="800" alt="image" src="https://github.com/user-attachments/assets/cc6c39e6-db0a-458b-9b4e-dadb64504e95" />
+
+
 ---
 
 ### Interview Preparation Platform
