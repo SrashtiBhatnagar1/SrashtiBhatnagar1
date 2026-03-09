@@ -90,6 +90,10 @@ A modern web-based invitation website designed for events with interactive desig
 
 **Tech:** HTML, CSS, JavaScript, React
 
+<img width="1537" height="800" alt="image" src="https://github.com/user-attachments/assets/f6192de1-d608-4348-b8c3-aac4f20b0f27" />
+<img width="1537" height="800" alt="image" src="https://github.com/user-attachments/assets/cefd100f-9d78-423c-b27e-f45d850cc07e" />
+
+
 ---
 
 ### Hotel Management System
