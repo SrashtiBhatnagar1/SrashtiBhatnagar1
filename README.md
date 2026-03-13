@@ -2,7 +2,7 @@
 
 # Hi, I'm Srashti Bhatnagar 👋
 
-💻 Backend Developer | Java | Spring Boot
+Full Stack Developer | 💻 Backend Developer | Java | JavaScript | Spring Boot | Next.js | React.js | Express.js | Rest APIs | TypeScript | Git/GitHub
 
 ---
 
